@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luscious Homemade</title>
+  <style>
+
+header {
+  background: #4b2e05;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  flex-wrap: wrap;
+  
+}
+  .brand {
+    font-size: 28px;
+    font-weight: 700;
+  text-align: center;
+  width: 100%;
+  text-align: center;
+}
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.menu-toggle div {
+  width: 25px;
+  height: 3px;
+  background: white;
+  margin: 4px 0;
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+  nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 25px;
+    background-color: #4a2c2a;
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+}
+
+.logo img {
+  height: 60px;
+  width: auto;
+  filter: drop-shadow(0 2px 3px rgba(0,0,0,0.3));
+}
+.logo img {
+  border: 2px solid white;
+  border-radius: 8px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+nav a:hover {
+  color: #f7c873;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+body {
+  margin-top: 20px; 
+}
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #fffaf5;
+      color: #3b2f2f;
+    }
+
+    header {
+      background-color: #4b2c20;
+      color: #fff;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #f4c27a;
+    }
+
+    section {
+      padding: 20px 10%;
+    }
+
+    #home {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    #home .text {
+      flex: 1 1 45%;
+    }
+
+    #home h2 {
+      font-size: 2.5rem;
+      color: #4b2c20;
+    }
+
+    #home p {
+      margin-top: 15px;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    #home img {
+      flex: 1 1 45%;
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fffaf5;
+      color: #3b2f2f;
+    }
+
+    header {
+      background: #4b2c20;
+      color: #fff;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav a {
+      margin-left: 20px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 2.2rem;
+      color: #4b2c20;
+    }
+
+    .section {
+      margin: 60px auto;
+      width: 90%;
+      max-width: 1200px;
+    }
+
+    .section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #4b2c20;
+      border-left: 5px solid #f4c27a;
+      padding-left: 10px;
+    }
+
+    .items-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+    }
+
+    .item {
+      background: #fff;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .item h3 {
+      margin: 10px 0;
+      color: #4b2c20;
+    }
+
+    .price {
+      font-weight: 600;
+      color: #4b2c20;
+    }
+
+    .btn {
+      background: #4b2c20;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      display: inline-block;
+      margin-top: 12px;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: #f4c27a;
+      color: #4b2c20;
+    }
+        #about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 50px;
+    }
+
+    #about img {
+      flex: 1 1 40%;
+      width: 100%;
+      border-radius: 15px;
+    }
+
+    #about .text {
+      flex: 1 1 50%;
+    }
+
+    #about h2 {
+      font-size: 2rem;
+      color: #4b2c20;
+    }
+
+    #about p {
+      margin-top: 15px;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: #5c4646;
+    }
+
+    #contact {
+      text-align: center;
+    }
+
+    #contact h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    #contact p {
+      font-size: 1.05rem;
+      margin-bottom: 30px;
+      color: #5c4646;
+    }
+
+    footer {
+      background: #4b2c20;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      margin-top: 50px;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 30px;
+      right: 30px;
+      background-color: #25d366;
+      color: #fff;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+      z-index: 100;
+      transition: 0.3s;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+
+    .whatsapp-float i {
+      margin-top: 15px;
+    }
+    .menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.menu-toggle div {
+  width: 25px;
+  height: 3px;
+  background: white;
+  margin: 4px 0;
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+  nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 25px;
+    background-color: #4a2c2a;
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+ 
+}
+
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background-color: #4a2c2a;
+  color: white;
+  margin-top: 40px;
+  border-top: 2px solid #3b1f1b;
+}
+
+footer .social-links {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+footer .social-links a {
+  color: #ffb347; 
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer .social-links a:hover {
+  text-decoration: underline;
+}
+
+
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="logo2.png.jpg" alt="Luscious Logo">
+  </div>
+
+  </div>
+<div class="menu-toggle" onclick="toggleMenu()">
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+
+  <section id="home">
+    <div class="text">
+      <h2>Luscious Homemade Chocolates</h2>
+      <p> Welcome to luscious homemade
+
+<p>Pure. Hygienic. Made with Love.
+
+<p>We craft 100% natural homemade chocolates — free from chemicals and full of care.
+Every bite is a blend of purity, taste, and happiness, made to bring smiles across generations.
+
+ Taste the goodness. Feel the love. Share the joy.
+</p>
+  
+<section id="products"></section>
+<h1>our products</h1>
+
+<div class="section" id="normal">
+  <h2>Normal Items</h2>
+  <div class="items-grid">
+    <div class="item">
+      <img src="https://img.freepik.com/premium-photo/white-chocolate-bar-isolated-white-background_517510-2772.jpg?w=2000" />
+      <h3>white Chocolate</h3>
+      <span class="price">₹200</span>
+    </div>
+
+    <div class="item">
+      <img src="https://img.freepik.com/premium-photo/tasty-dark-chocolate_692498-5869.jpg" />
+      <h3>Dark Chocolate</h3>
+      <span class="price">₹150</span>
+    </div>
+
+    <div class="item">
+      <img src="https://tse1.explicit.bing.net/th/id/OIP.4pY5G56N1g5bWp2B3qtowAHaFB?cb=ucfimg2ucfimg=1&w=503&h=341&rs=1&pid=ImgDetMain&o=7&rm=3" />
+      <h3>milk Chocolate</h3>
+      <span class="price">₹180</span>
+    </div>
+</div>
+
+<div class="section" id="special">
+  <h2>Special Items</h2>
+  <div class="items-grid">
+    <div class="item">
+      <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/142abcc2-0c42-4491-a882-caef800ede0d._SL300__.png" />
+      <h3>Almond clusters</h3>
+      <span class="price">₹350</span>
+    </div>
+
+    <div class="item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbn09TTkwcn6vgldJlTDT9mx5VbB6QdQ9izC8lgpQhWVATE-F9RQKCG39XzecS0ZQ2f3A&usqp=CAU" />
+      <h3>Badam raisin cluster</h3>
+      <span class="price">₹380</span>
+    </div>
+  
+    <div class="item">
+      <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAoHCBUVFBcVFRUYGBcaGiAcHBsaGx4eHRsdHSAaHSAdHSAbICwkHR0pIB0aJjYlKS4wMzMzGyI5PjkyPSwyMzABCwsLEA4QHhISHjIpJCkyMjIyNDQyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAPsAyQMBIgACEQEDEQH/xAAcAAABBAMBAAAAAAAAAAAAAAAEAgMFBgABBwj/xABFEAACAQMCAwUFBQYEBQIHAAABAhEAAyESMQRBUQUGImFxEzKBkaFCscHR8AcVUmLh8RQWI5IzQ1NygqLiFzRUY3PC0v/EABkBAAMBAQEAAAAAAAAAAAAAAAABAwIEBf/EACYRAAICAgICAgICAwAAAAAAAAABAhESIQMxBEETURQiYcEyUnH/2gAMAwEAAhEDEQA/AOhqKettSClbQVWyYYprRFJQ05SASopYFarJoAUBWVouACWIAG5OAKrnEd++BRzb9oWIwSqkrPrSlJR7NRhKXSLMBSWqld4u+LJa9pw6jSftHJ+A/GqsnevjLgzcIB6edRlzxRePizfejrbXVXdgPU0u1cVvdYH0Nck/eLMVLNJ2JPX407w/FXCGZH0leQnPpG5qT8tfRdeDrs6zSga5n2N37uqNFywxjmDJ9anrHfQH/kOOpJA+/eqLyINbZCXi8ielZb6yq8ve7hphmK+o/KpDhu27Fw6VurPIExPpO9UXJB9NE5cU49xZJCl03Swa2TRusrKysmjKysrKQGVlZWUAZWVlZQBFGmS1LJpF66iLqdgq9WMCqdGR609ErVJ4nvxZViLaFwMaidIJ8gckfKqxxHal689x/wDEXFD/APLnwADYAcsY3E881GfNFdF4eNKXejqV/tKynv3EH/kJ+QqPTvTwx1eJhp6oRI6jyrlvAcMA5MsP5SOfqW+6aeaxcDsUCuDjmGHXBwR6E1F+TJdI6Y+HH22H9+O9HF3w1jh7YWywhjI1uDuIOwrn3D2rltiraUOCdWYnbHXFXH/HaSV0XC4MaVCk7bwSDHntQvFWlvaHWLbIZgJM4iCJ3qb5nJ/sWXjxj/iwPh+JYCLkCPdZThvLSeflTty4bjz7TSgEQd9VZ+6tSkm6GYSYgg8tpJgnHzpdvgUXJty0RqaDt1n51B1ZXdDyezgfaIM4OccwBR4uMCQrEYmTttvNBoNOygqDmFIIA33gN6CPjRT3VOkqTmIKgwRuDHmBzkVNr6KJgTcJcwbd4HG5gyeozjnRHGcdcXTcveHZSyrCgQACY6+fWnNRK5JaRjIB9M4nbnuaXb7QWIdt/CVb3s5gjr5Ux19GMrpcZLgBYKG0/b0nMmJxkfOh7gXIZDoMbAj8dxjpSnRQQbbgasyoiJMGSInbnTyOwMMfL7UHyII8OQM5GDU5PejUV9kh2Z29xfBkEXDfsAZtOfGo6o5E/AzXQu73eOxxahrbgPs1tiA6EbgrvHmMVzG6oCgFV1DbOkhdjMYPXoagL/YZuv7Rblu3IAhTqJjBMgiR1gDEV18Pktak9HJzeJGW4rZ6HLiki6Otc54Dtt7dq1buOS4UKGZp1xiZMb9N6OTtW5NdP5EDk/EmXoGt1C9mdpahmphXBqqakrRzzg4umKrKyspmTKysrKBkPehQWJgAEk9AMk1xjvF2tc4q6zlnFv7CAxpX8CRnHM10vv5xns+CfMF2VB5yZI9NIauP+1Ej6Rg9M9M1Pmk+i3jxVWbtT7oBA6cjRlu6EjUwA6E4z0mhBc0jYZ59aZFyTjl9OfWuejqsmBxFtpbKnYMYHPaVyR+dPHiXSCCCOqsOnSR571BG96/P9bVicQOYBznc56ViSKRmWO5eS6ojTqxmdwCMEA8xM0UrrcTQwRiRCMB4l+JA8sAxVdTiQR4yQvKMRud8zUlwF5UAODOc68DOZ6xU7ZVUwvhBpY22t6HEfanMAwCpM7ijYV2IZBrnMEgkEgiY9AfSabsoj5LGSIOpoYD+VxBG5/CKkb1oXLYVZLAhgpMODuNLHBByDvM+VNxsaZF3+F0FHXUV1eMHxwIMEamwR4cjO2+1OjhZUkFZifeknbImJHnn8adu2LgiSZj3gBI31AhjjYes+VBP2KrsNaG4FnSytocTEyFbSdvKlX2K/ojX4biluM9uy+hjMNfkQPe8OsyDy2I+VG8RwNq4zm7YA1afGrap0gAYEFOe2Tk9aJsdiG2ZtnGfeBLA4JzILcxv6Un2z21JK6k31ISYPPUpGoY55jrTctjUFRu7wA8OnXIA2ZgwgnIAO/oOfnQzXA7hrd9gACGS4pg51fajOTygzvsafsdr2r2Ld32bqRpDSoMTIIxIIHLOZjFO3OzXLqwUM4UFV1hRInEx4wJPTHrjLVLY07A24mGCOvvSykAlTkgxA2IjHr0NC3eNtoSA6KdUwyNPimNxBG3iBxImpey9m74HAS+N1Zgrg9VOAwg7EURxHCIXglfdiGHiDL5E8pPUZ6GsJK6aNNutMjuG4x8W3Xl7pRSJJgGW5enWpngbpCDWVBnlMSTt4iYP5ctqB4q6qSIDMpgERLlgdt8yCMmcGakOHtNcW17Mf8QQGZjzGpTpOSog48tudOEGmEpqiTsXSIINSFrtgrvUfx1wW3RGgBjFtpGpjGqCB5dKg+1e0Quxq0Zyj0RlGE1bL9w/bannUrY4pWrlvAcWWEk1YuA7R0xmqw8l3UiHJ4sWriXiayartntbO9HfvEV0LkiccuCSfQL3r7CHFcLctQNcarZ6Os6fnkejGvPacRPvCDsARER1/KvU8V58/aV2COE4xygi3em4vkWPjUdIbPowpTV7HxOtEIjBvP8AKeVbgTGPw2neooMRsfrRCcTGf1/apuJZMNdecY+nyFJvORgiQI5em1MLxgO8xTvtlOefOT+uVYcTSkaW7B57RH96IscYVjLD6j6j6UMUkAj4jlWJYAMagC2xIkTyHlWHEpGTeiVXjlAZ2bwgEjBknIER586N4bvRYt6QZxADKPD5kHfAj6+lVjjWuwEXxIQTpXfwnJ6/2oe3Z1hABKg7iNzy8R+tajxJq2OXK06R0B+3rijwql1FPMwwU7EHcx4cEUD2j2u1nUwLhQfGrBSfETDI32hPIwdtqrN0vbQ4ZemSftQc7xI28q12grXlX2bFyANXUk4XHSREehpriXsUuZ06RI8N3r1EqzXLSn7VsjUSMiQYAnIkZo+93kuq4hneWlQQhBQb4UAqQsHzIqp2Oz7pLEhSU8RUnJCySRiCBGalO0WAv29SXLSkhiAfEFIhgh32gQfnBrb4o30YjzyrZN8bZVL91CiMpOtVCkjSw1asArHhbM8hQoYuLfswoQDUNTsVkQcQRoM7R0pPa1ke/aa4WIg6ZkKRoChJBltUY5beer3Y96zbtv7AaWUllIE6ckkF4kRyMxmDPupQNPlo2/ax1j29vXsUfUHwygDxHLLq5lpAmKG4+7b9tbUKVUDSYIBJnIld1ksctOYJ677PQXwy208ZgLah2hUhwQYISSColickRBka4ZQtuLtom77TSAJlQVPgIKwZLIwgmJ5TB0oJGZcjaHOE429rW2n/AAyTpQrIK5UKNQkxkgTOT5UnijeIQe0dAkCRqUKQYUkKMCdUHkYOKluO7EsLa9tY4keAI5RyJ8WPAZ1AhwQVYageWRJfYvYS+z18VY0FW9oLhuNpNsL7RkdQ++k8wCAp6VpR2TfJqgDsS0SDLC6Vl/ES2lgSCwLnBMLA5/Cs7V4e44mp7sPgLTXWtItyEe4wLJ4HENJOwLqGUA6jsvLIdu8MCD6VDlWLtHTxPNV9EN2aWCRNHKXGRQfDo/tIirDwlkRkVHRZAvDdosDBqT/eHnS27LVhtTf7sP6FK2a0dMDVU/2j9gni+EIRNV22Q6Zgxs4HWVnw8yBVl4i8qKzuwVVBLMTAAG5Nc17U/a5bRyLHDm6o+276AfMDScV6Ta9njRTu0cdQmcjY/OnFcHb+n9KO7x8fZ4i+961bNtX8TJq1AOZLEGBAJzHmajdA3k+vKptFrNkQOk/SkonMEzz/AF8qU4PM1tHjYdKyaMF87H50Wt4NE8iPLpmhbuKbeTEbzyoas0nRviuKJeUJA2Hpv8Kkk4pRaUOqyZ5SfI4oKxweplPLGTjnvTh4tS5VlOCAIAkBcbR9KevQrfbDOP7UcrrXSF8IBgHURJyPPepDuxwwuKWGkBpVgDBXfSVmT0MDeOtQnHcOmWNydSalAH25yDPzx1pXYSeOAGJDZIGAI2PnqA/Ca0+hRbypkl2x2PdtKbtvxrOl9m3Mr/3SPLkTQq9rstpA1tWGDLKCxgzhmnBMSPzMy3D9oujL4lySQp3gGYzGMmIz9KiO2klB/Epg6VIABLZJJxkKIwMiNqUXfY+TXRvsztm9srsZhSByVWJWYGYJMHcbCi+O7Y4jUyvN1NWoC4A2lsCQDgYC4iPCKY7LdbehmiTEkLnJnV5kZ+lWXtzgOEvlP8ISWAGtmnxT5HINJsEnRX+H7QTWLqF7d0lQ6iYZdiR5jEqcED4VZuy+0Rxt4WWSLpaVu6tJJUo2d+dsHJJIUA7CLL3R7h2AouXgbjbw06f9vP41Pdqd0+CZg+LVwRDodDCDI2wfiDWlF9mXNdHN++Pdtbb2i90I1xbhdisD2i+zAA+L6sAY1ROxG7vd5Llp7li6C7m2yjUQyyg1wdYypVYwciAKn+9fatrWlm2VdLF4a5gkIUVcF4BJd3MgmBnEmqZxXH2xfsu6F9BUupABKgn/AEy0AkaIAmSAM0N70JJ1skey+9jsPZtatBkZmnSQSzqyMzKraC+ktLaQRmNzNh4i9Cay0kjPn8+dUK8yC57RfCXYsBgeIs0ztpAIwOYjrTnaXaN6RaZ50jSCTPhExHlUuSOWi3HLBWSt7vCLbTRVrvpbAEmqLxttxEmQaVwPY125spA8xvS+KKWw+eV1FHWOyu9Vtx7wqY/f9nrXLuyu696TqwPI1K/5YufxN86jKMU+zojOVdHVu/3Z93ieBu2rMa2AMH7QUglfjEV5641YlSpDLvPOd/kRFeheyu30vKIO4rgneKw9rib9u5ki42eRkz90V1y2zggqtMi0ABGd6WH2g+v66Uiyhbl1+Fbe2w3pjHQ8zWasR+uv6FC6jTguDalQJi3OAKTxC+GPjRHDJMnBiTy5fran3AYRpl5z+VZumUUbQNwpESXAbYKZ29eR6URxalNTQTrgahBg7x6707xVi0wGlVUyZAJkEQNtonPWn7KqttbbqRmZwRvuaE12Nxa0C8LxVv2byx17KGPXcg9T6U1wzG1cUkMFnUCB9obHYznpSLvDpqkggHAAz4vQ7Yovh7iAEvq6BcHY4G+2w/vW9Et2F8TxYhXLCRldSx5RIzzJ3+z5iojiL5wuAWyRECDMCdiAQPnUrxJK65Eo8HS8nTt9qPIb9fWobhE8TTggkRuFAnHz+40RQ5tiBeyCWMfOprsftS5auLct6SV65BHQg1B8SkT0/WKHtXCpkGhxsxGbTo6zd/aFxBWNKW/+0lj9BA+JqC7Q7Zv3QW8TDzJiPhFVrguOx4swZEnBPnXRe5D8C6ar7PdviT7MKTgTGkDfFZdt7ZdOKVpFPsTbVrjJ7w2zOoHGST+vSoRbVy44JU6icTgEnqzQAPMnFdO7ZtWrjg27YtqD7gOrJG7aTAMclnfMVGpaBbcDyjEHlG/zNQlzYOlssuLNJ9FZ4buhx7MGNlz1l0B+GpsjnIq7cZ3SVrdvXh0QLEzp3OkE7gSaleybrKoXVq6DUMc4ycVvtftMBCWBHnQuVyYPiUIlMTsYLdAbKg1arfslGkALULw3HJcgr13qYK22G4JrPJybHxw1aDOEKkyGmpGF8qrqgAiGAov/AMh8xWLKEj3b7B9iK5b394C5a4p0uEMzOz6gIkNBECTGMfCvQNu2K5H+1Gwx42dIEW1IP8XvSPUEV3ONI8xTbbKLwjjQsRA35Ryj4mlcQNSiByE4PxGaHVQAQME9diRBPx3pXDXmg88YnH63FZcSikCvZ9PSmWtmjriEAfaPM9P0PupkpQpDcbNWLoHWY2ojgSzvnADat489zQumM0St5AB4cjfzOd/QUmjUXT2P9sqBpcAiZ1TuGO2QIiKXw/HFwoKyYCiIyBOBPP8AKmf8e1wgEosnc8ogSfLFGp2jbAIuEdCtsxMbknlJ6fWitUNyVtpgy3Yj/TlUJPMFp2mNiAKJso2hSDpBB8LGV3GJjBAA33x6UnhrwLaEUlTHjmAMknDLnfl0504OCIYAliM+HdRO8DnJ50nJIaTYi5cLIwQSV2ILRJxgkCYE4PlQvA8BchgVyczq6dRGak+HvyNNvJnTg6ZmcycAedE8LcJlQqlwDKl4JI5RyPPlyrD5JekNccW9sh7fY1x2yCQAZjf+uSOtFN2PYVdWqQDDb+GTAJgcjg+tEm05Dg/6YZSF94spEwTGYYEQcz8qj+BJc+wfWHgyxJ8O0SPteLnymMxW6lL2Z/Veh69d4O22kIWgb7jVn4Fduu5qU7N7etTi2BHiBEjxZKz4fuPz51zieE0Qxg+EEzhgSTpkEbnwnHI0ldXs5kwDOZgc/wAZ250PjTBcri+kXDie8dsyXHlIMgyQYPhGIn5RWm7QCuk6WXI1apjeNUjpsNsVz13zzqVtX7boqNqVyw/1AZECcFIyZ051dd8UvgihryWy+8P3hCMutPaJ4dFxGnnqhl3XxaZgny5U/wBr9uW2t3FZM4C4jBAjnE55YqmvY9m66FugsdCqci4PCZWIJ94HE8viB2n2qdTIoUoIEicwBJz1Mnp060vi+h/Lq2X3sfhra2xIycmpK21pcxXKk7cugQraa2nb14LpLz50nwsFzxR1HirNhmyc7xMUN/iOH/m/3GufWe2LjKZbNC/4y5/GfnWPgZv8hHqKuXftc4oe0tWx72hm+AYSPlP1roHH8Uy22ZE1sASFmJPSvPHaXGXLl5zdLagTgkkrJJ0iehrrmzhhGzLyKAUBGtZJmdpwo/mIk+nPNA2mYTpiCdvnt8qkL9mX1bFguTyO0/DSSfShLNgtKh8HJxsR5dKEMzh3kRI5/rI9aJbhhpnn+EcqFS2ByzzM/cOtP2HBIUsfzB9R1j51ia9opCXpjC8MWpS9nMalQ6qfGQD8c8v0KJscRbJAJjMkgFoHpzxyqDnL0XUIshz2UcEjH3xTtqwgbSlssYBgAkqMe9jFTHE38nSpcCQD7ogEe8DlZnHnSuyLqst0sQrawQs76RGcTnPwmmpSathhFPRBP2066gluAN9QJAjkdooK52rdYQCdoIAxGIx8vpVw4vjxp1jS5jw+Hzyp/iO2aj7r27twtbZEkAPICrmIKiJy0yOWD1rcWvoxOL/2IO5xboPEhD4yYg/AbEbjpUp2Vx6s2m45BKFVYo7zBwsKcc8/OnRxC3FyLZJcIyMQwLHWAwzIX+YbT55r9+01u5pmCDGPT8aqkmTblH2Si6muC2zrpV4lTqEc9t0kH/dW+O4qLj3BbVS4xuVgkzp1k9QPLEZpjstF9oodipIMmJiBiBiZiN+lKe2Zlg3iMgjYgRKjqRI59OtKhpuiY4jtO2ELKtp3e2DcJHiEKAVxImSDnGAYDTWuHvW7nD6/YuQjO124pLEknwgwAttYKiRB9Ygj8JxYte0K27bodSMLkAjDGVhiB1MTBAAMkGovsHi7iXPAxE+9B8LA7hhsRmn0rB03QGtnyk4xv1E/OMUriF9nEkE4MeRAP4ij+IsqEe6pAAOiAcqTtvmIMT5fOELHM5J5zTWyc/1LD3euLdZrd1gCil7bTHiUg6TgyCNWMVJ9++xBYW29o60KqXj3rbMARrG4DbgnB++n2rpUqQdv0atHF9rBmDIxt6rSBwzaxcK6lIBIjSbZWQw94H1Kap2aUso0VRGEUpLcjAqY7c4IFbd9AqhoRlVSo1DZhJMhhvG0edCW+He2ZZcbTyzTvRjGnTEcKwB8QwRHoaf/AMIP4h8v60Gl6HAMRNX32XDf/bpGls6s1+a4X3psaOMuhhMvMriJyBXYQ8Ak1yHtXiva3Lpne4xz5Y/pSnIIIi7xKQ041EHeQCCJ+ppu9/puGGx+P5Zma0t4yUPPGduf40ni2LC2vQAGAOYHT404ikh61dDHUIEsTnlmelN3n91h8wfScfI/GmgAMGY6eQ60u1ejVidQxzjny/XpQxLQ6/FQQx3505Z4zWHQHSSQFPQ5+/nQV1NJg59OvnSUuBTIJn0oxRrNhALop1MRqzAODBIzG+fwrfZ/FXC4CvmDuQMAEkEnykD1iheI4lmGncdTvFItb4369KKM5O9Bd/icxLFid8AREZj7W1FDh09kbofIZV0NMyQxY4wRgRO4J6UHcOtgxUbAGOggT6xSm8MgZBJwenKY+191A/8AodwPCLctvptnWCSTOPHpFtR5kzg78vIzi+EVLRuMLjXGEqD7ltDJYBTLDYicDc8sxNriS3tAX0a4xMK0EEBs7A5k/wANTNjjVbhnA4ki8qFCrDwvbfUHXU32vEMDkMTyDS6IEOwKXJEzIBz7pxI5j781P940VbiPwrMqXbC3WUN7msP7RJHIBDM5x6AV+3b1nTbEneTA+UwP1iiuEZ7ZfUJJV0bXED2iFAw6NkkHlFAI2naKDQjJrRT4gDAfM8xvED4Uni1KszW7ZQbkKTpUGCFltyNQwcihtKIYPvAnbERzyPX5UZd7QC3JbmwZwBqDHTmDO2YjzoodprfZF3uJIlVOGUBpzJBn8BQyCTE0VxnDgQVnMmDkjOOWx5VnB2Jzy2I67bVpNVok029jSgD4z+FFcMkOi3NXsyYYgcjElZEFhNEW7Id01L/pzv8AyjeJ36RVl7E4JryOtsW2wWdWP2OUrHhMhNiNp6istm4Qtkdxt21Z4ZrYXWtzUFaZypTS4x4SPFO8hgBsah+G4ktbKsT5Vcu0rFnieBFu1aYXrRkxtzmT0qoXIBWMED60kqRqbuWuiNuLk450uPM05xFyeVD6/KtEz0VeiuV96bdpOKZbQyY1TsWaTt6Rt1rqF4k1ybvJpt8Vd1hmkgiY5jf03xWZo1DshOLtkQef5Uw7nVPP060+1wsp1df60zcUb/l8KSNv+Ae45mMz9acsl5AJjoT+ttqVe1khs45nP1NN3r7FQrQY2PQcx6c6oiLTskbQ1DIGvoPKgOJ3x6n150rhLxmPI05p3c5zSuh1Yzw3DXLjBLaMxP2UUsT6Ab0b2VwJuXvZsVt6Z1Fv5dwBuzdBuaM7A7Tew6ujFdLoWCmGIBJweg5g4M7Gie2eLFw+AlWVmIBgTqIYEFcl5EyT0iKWRvBEf2hwnsrrLrDqv2lxM+XIjb4UKyDSW/m0jPkTOfT7qk+2uKu33GsanIjXADOdyXbYtyPkoqHF84TGk5I8/wCmcjqaBNUJYljEyfT6DrTpXd8GIXlGx/I1h0gzgFTtz/tP386y0ykkcjmYHhPlyoEvo0NIIUsAJjUMwPMLk05YC61bXBUA8xqgz5RygYOBWLetjZZzmRj6UBxWXYjaTHpyoWxv9d9ls4Lh7XhY6WlScgzzHTIGc+VS1vh7cuuoKApgkAZ6emR1B++icNxTpGTjaSY/pUonF/6asYKqYJgF5MsIH8Mx8vSoy4nfZ0w5Y10SnD3mc6GRJUwzK40NJAJGMxmc8t6nbPdtL4C6/Zs6HS4EAEERKk+L7IxnxAzVE4HjGVtIgapzHuk5++Knuzu8zqdJMBFISP4mM7Ecx4Y6c9qHFp2hqSkqZCcZwvE8O4tupBUSMSsEzK8iJn61IWL9pbdsByjbPJO3QHp5UZ2r2lcayQ59p7JlVmM6mDgEj0mOn1obvJZ4aUPDkG3cQEjnbcbz6/hVE8kRlHF0iZ7M7SFl10rNpl9mzDYzsT6VUO2E0M0GV1EKfKpHh714KOHtksjQSNHMedT3A917l06rqQsU0xS6OeKaIjzFdJXujYUwQB61v/KPD+VPJE8WXRh1rlPfLU3F3NRUwAFAOdMA56V0K9xZHOuad5OMW5fLIIlQCY96JzjyI+VEmKKZDXsQW6H55oVhO80/xWQuPyH6zTGdztED5fd51pITYovERtSdYPnW1tEx1I+QpRQDmCd6Wh2xK38RiPqPQ0rXj76QybfWlaPnRQk2OWLxGxM1OX1ItWrlwLqIJUT4ih1DVHSQY86r6gyAOf0o29xB8K6vDoAAJO0zj4zSaKxnSGuI4kvDkGQAoOOW2I+pk00zEsrRhYwT8/gc4pZ1CRA+dI0UGHsf7SIcq4OSII9Nv16UxYYjz8qyMUvh4EzE4xGee3X0/KhdUJ7dmxckEASN2PTfrSbzKTAjqTEZ6fdS0Qq8Bt/kcTBptU8Wftc/x/GgbtjSLkzjH1p5BOJO/wBfX0ptLc6c5O/w/QrRYglOROZn4GmCdCruABPPPw61KcPaOq2qwzEjSogmWIG/Tbcc6j2tMhXmrbRz8qvX7PeAnjLaaASrF2MiFVRjA5zG9Yky0FTbZL//AA4u3NftLmgMVOlc5UAZ8vTyqR7L7icNwyFrga4wzO/yAro6KKw2cyYraiktEHyNu2VLgLvBaoSAwGxXSfrQvavbdq2SijPPFW2/wCN4vZKT6Co/juzLdw6WtjV1C4HxqU1OtFIShe7KEe32uXAii2hB3uKSGjlI2qU/fJ/6XDf7/wD21Zbfdm2CMD4Cn/8ALVrp9Kmo8hX5OM55xjGKofanDEtMAQdJHluNqv3EZHrVO7bsMtwnZSJnlOxB+EfoVaS9olGumQN4MWC+H1yI8zNIvcOyydwOYyP7UeIAJbnAwY5/XenVMDoBGeX9s0vkY/jTINmgQOdPLcUA7zAH9RR/HIpUuFkDnGMwPvpi3w6m0X1AsGC6IgwROoHnkEEfGtp2rJ406Gl0xE8qSSDzHSTyzvS3tgGB9Y6eeKYZxP3UIT0OOAvMGDy5+YnlTZeaWVBzW1Qf3oGjSAmnVQ9a2txcSY64P060yb85jFKmzVpBItzTbppcAnbPxPL12pXD8SB5kdc/E0LfJmSZzM9TzNOKdik1WjbOSck775pZuHaAY+XQVqzbnnTiWOcYjqR8cU20JRb2b8BQgwrFpBGIHnGwnypxOHUsksG1bnMyJkdfOTvNMIkEEjV5fren7ipbdijE7RBgrO8nqD08s0jf8tDnBuuq3mQpLkdN/LyGK6F+zUWbXEX77PoVU8WogDU5DQMySANt5JEYmqP2LBZ0uL4iCVP2g0QACOREz+cVI8BxdoFQupjrZ7j9ST4FUKYjTjIyWPIVKUqejohC40/Z6B4Hiluoty2ZRhIPl+dPkTVZ7i8Shsm0ikaD196cTHKIiMbVO8Z2jbtQHfTPMqxHxIED41aM042zinBqTikGRPlTbJO879aRZve0UOjoynYrkfMHNAds8bxdvSOH4Zb0+8WuLbC/A5P0pt6MqLuiXKTv+vlWaR0png7lxkBuWxbbmuoNHoRvT9NbEcI4y5dtodJDdCRtFVzj+MvXEXWkSxB07RyJAmI9aMbtC8RlgduQn8KE426yrqYABmgkGSOe3LA+lYLAFoEidJiCDzwPI70xw6+MgNCfzTgcwPyoyzxISOoPXrkTP6zQPFvqMKu+/mWM48qyu6NumrHblsmYMjV6SDkQD5UACRjIztOAfzp64zbtyA/ID+nlTPtAWkiRzya2kSk9hS62Ukc8EYjERTF20QPQ07bv8hgT8ppF0jIJyDE8jQrB9DJEUnVWFp2+VOLbJ+w3wGaZkSIiaUIg9Tt+dO2uAusYW25/8W/KpF+7nFsZWw+nlsOXQmRQOiJVjAj9R/asutkfrltU9wvdDi3/AOVpPViIPlgkj1or/IPGdE+Z/KmKmVm28EdM42EnlTrcRyFWjhe5HGAkG0rDbMfQz9a1c/Z5xoYsiACcBnE+mMmsWmyitIr9m0Cyj2kSc+E+HPr+VOcV2f42gyZMgdYnwjn09atPA/s442Vd/ZIJ3Zyc+gG/lVw4L9nNogteuG4x5IxCgQBpmdREDrWd3opccdnK+BsuyarZaZHhAknOSJkA4HzFHcN2LxNy4WVGDMZbX7pGJ1bAV1fs3speGlLHBQJ3JLM3xj05xVh4e4uxtshUSx0EL6AnJ+VYU021/Q5ZKn/YN3K4BrNgqWOXJ0kyBGPCSJKmJ9I86kOO7Bs3gdakE+8UdkJ9dJyfWhWawbntWuaoEKoeNOZMKgDHYbzUxavrcHhYH9edbhUli6JTyUslaIzg+7Vm2AEa6sMGxeuCSNtWlhI8tqkn4IE6i1z0DsAPgpFPoIpU+dUUUtUSc23bYiza0iAWOZ8TFj8zyp/4U0G/QpeqtUZPMjH1oTj11LA3BnPy/GrCvZ2rG8An0jOaQ3ZigSQYPPm3kvl5/wBqlZbFlRa6IMqF8h18prXB3mDAiMczkCMjcHarG/ZgIwo+Wwpp+Eg+FcDy/WaeQYsiE4G5cJYsuTOWE/In8Kft9gk73bajqXH3b0ewOxX6fdSks2+YIPKP1tRmGKHuD7r2Dl+IU+QOPpmpvh+xOCt/8y2Y56tR+tQXs1+y8ev6z8q0BcB5/AmlmGJZra8AgJ1DHJbb5/8ARH4U7Y7V4MNAt3COoUfcSDVW9o0QSf160tFHWPOlkPEutzvDwi4RLjeekD72ozgO8XBkQzOuftJj18GrFc+FgTIanQp/vTUhOJ23hOHtOoe2yup2KmR8xTfH8ZYsrquOqjpufkM1yrhblxFIW46g76GIn1ANaLqWh7hB6sDk+Z2oc6BQbZ0j/MnAsh/1dPkUcf8A60Pd72cGurRruHJwCZPq52qiotori4CxyeY9MbGaZFpawp5dFJcePZbW78p7OHsavLZQOW8/PFAdn97UUkvw9osWJBSVgcgZmT51XzaxjVFJtIvWk9jWtFyu9+X/AOXaVfMsW+mKjO0O8b3hpuKmnHhgkYM+6xK8vhUI6JyP3/jSHsahg8qHtBHTtEra4+4P+Hde0pOrSgRQCd8BalbfeXigukXD0kqs+sxk1UNBGJn0ohUuAc486Iquhyd9lrPeni/+oP8AYv3gUm53u4uI9qq+ehT8dqqrXjzIpA4gxmZ8q3v7J6+i4/524oCP9InqVP51r/OvF/xWv9v9apj8cg3z6maT+8rf8P8A6adszSJ3hu8PAXGHtbd22vMaZB65Qz9KOe/2dcaf8Sijo6xA6CQI9K5po6GlayNxRih5M6xZscCRAvWWJMjxqD/Tp5VG8d3bNwkoUUcgGkDzJEk/KucsynlTOkqZViPQkfdSwDM6MvdB91uIxg4nnnrQdzuXxGToVhv4WFUdeJuAyLjgjnqP50Qna/EKIF+6B/8Akb86MWGSLBc7s8QI/wBK5noAaYbs27bObTGOq1GDt/i4j/EXY6az+NLXvJxg24h/ofvFGLBSRJDhn2Nlh0lT+dO/uW4xxab4Y++opu8/GEQeIaPRf/5pB7e4n/rP9PyrOMh5xJtOwL3/AE3+ImkfudwYbwkev5VD/v7iv/qLvzpo9q3+d25196moMM0WW12dcABGR5yPvp8dj3MeHO8al2+dVY9p3yIN64R/3GKaN+7P/EfO51H86eLFmi0Xexri5NuJ28Y/AVv92uBlgv8A5TVVc3PtOx6eInf1pvWeZPrSwDMtD9mlfeuIRPM/lTFy7bSCSvwY1AwDEsTWNZG8/ryp4CzJv95Wic49Jp7h+1rathdXwifrUD7ACZzB3+6nTa3AEx1p4IM2TH70VrjMLUzsJgD0iKxe0XbBUKPVjHpNRiWnAEOASuoCeX5043B3IJ1mcYM5nejFIeTDxxTOxnblA39TyoHiLsnLk+Qoe5wrqCScTHr6Vq3w7HaZ6flTEK8IAMTk/Os9qOgrT2CBkHyk0PoH6NAA4u+dbB5bfryphfxpw7/GmZHGTzppgRTqfhTbfhSASa1SWrf5U2BukxW25VpNqQGxStNJXelrQBiTWLzrKVQBiCn0U+prE/GnF5frmKAMJO59KyVIHkc+lF8D/wDMKvLXt8qj+I3n+agAg2lIMdcelJ9kQsid80y1bVznNAD4svG+COv66VjC4BGnYTjpSLd1up5U5Zc6t+VADJVufIfTnT9k3G92W0/GJxT4bxP/ANhqPtcQ6ltLEYjFABXE+0ka8GMAnlWrVtmbSCNROBO9C8RxDsZLE4ptHM70AH3rLKQpOOX4z8aZ0jqKVdysnJ6nP31Ef4x+o/2r+VAH/9k=" />
+      <h3>chocolate with brownie filled</h3>
+      <span class="price">₹800</span>
+    </div>
+</div>
+
+<div class="section" id="combo">
+  <h2>Combo Offers</h2>
+  <div class="items-grid">
+    <div class="item">
+      <img src="combo.jpg" />
+      <h3>Chocolate + Badam Cluster + Brownie</h3>
+      <span class="price">₹120</span>
+    </div>
+
+    <div class="item">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.neZQPX0PznJRt6m_buCo1QHaE8?cb=ucfimg2ucfimg=1&w=768&h=512&rs=1&pid=ImgDetMain&o=7&rm=3" />
+      <h3>Triple chocolates - 500 gm</h3>
+      <span class="price">₹400 only </span>
+    </div>
+
+<div class="section" id="menucard" style="text-align:center;">
+<h2>Menu Card</h2>
+<p>Download our full product list with prices.</p>
+<a href="menu.jpg" class="btn" download>Download Menu Card</a>
+</div>
+    
+</section>
+
+    </div>
+  </section>
+
+  <section id="about">
+      <h2>About Luscious</h2>
+      <p>Hi, I’m Preetha, the heart behind Luscious. My love for chocolates began when I was just a year old — and it has only grown sweeter over time. To me, chocolates aren’t just treats; they’re tiny moments of happiness that connect generations — from little ones with curious taste buds to elders who enjoy a touch of nostalgia in every bite.
+
+But as I indulged in my lifelong love for chocolates, I realized something important: most commercial chocolates are filled with chemicals and artificial ingredients that don’t truly care for our health — especially for children, who are our future.
+
+That’s why I started Luscious — a homemade chocolate brand born from passion, purity, and purpose. Every Luscious creation will made using natural cocoa powder and cocoa butter, ensuring every piece is healthy, hygienic, and chemical-free. My goal is to deliver not just chocolates, but moments of joy that are safe, satisfying, and made with love for everyone — from kids to elders to grannies.
+
+<p> Our Vision
+
+
+To become a trusted homemade chocolate brand known for purity, quality, and care, creating delightful, healthy chocolates that bring joy across generations — one bite at a time.</p>
+
+
+<p> Our Mission
+
+
+To craft 100% hygienic and chemical-free chocolates using natural cocoa ingredients.
+
+To spread happiness through chocolates that are safe, delicious, and made with love.
+
+To inspire mindful indulgence — where taste meets trust and sweetness meets wellness.
+
+To create a brand that celebrates the art of homemade goodness while caring for the health of our next generation</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you! Reach us on WhatsApp for orders and inquiries.</p>
+    <a href="https://wa.me/919123596513" class="btn">Chat on WhatsApp</a>
+  </section>
+
+  <footer>
+    © 2025 Luscious Chocolates. All rights reserved.
+    <footer>
+  <p>Follow us:</p>
+  <div class="social-links">
+    <a href="https://www.instagram.com/luscious_home_made?igsh=eXNtdmRhc3N3eWxh" target="_blank">Instagram</a>
+    <a href="https://www.facebook.com/share/17Zs32Xijc/" target="_blank">Facebook</a>
+  </div>
+</footer>
+
+  <a href="https://wa.me/919123596513??text=Hi" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script>
+  function toggleMenu() {
+    document.querySelector("nav").classList.toggle("active");
+  }
+</script>
+
+
+</body>
+</html>
+
